@@ -183,7 +183,7 @@ async function renderCurrenciesList() {
   const selected = settings.selectedCurrencies || [];
   
   container.innerHTML = availableCurrencies.map(currency => {
-    const meta = CURRENCY_META[currency] || { name: currency, flag: '💱' };
+    const meta = CURRENCY_META[currency] || { name: currency, flag: '' };
     const isSelected = selected.length === 0 || selected.includes(currency);
     
     return `
